@@ -50,3 +50,4 @@ _sablonlar/               ← yeni süreç için boş şablonlar
 | Departman | Süreç | Sahip | Mevcut adım |
 | --- | --- | --- | --- |
 | Satınalma | [Bekleyen fişler](satinalma/bekleyen-fisler/) | Satınalma müdürü | 1) Sorun ve hedef |
+| Finans | [Müşteri vade hatırlatması](finans/vade-hatirlatmasi/) | Belirlenecek | 1) Sorun ve hedef |
